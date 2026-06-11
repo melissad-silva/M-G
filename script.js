@@ -118,7 +118,7 @@ function handleAnswer(qIdx,choice){
 }
 renderQuiz();
 
-function mountQuizFloat(){
+/*function mountQuizFloat(){
   if (document.querySelector('.quiz-float')) return;
   const quizFloat = document.createElement('aside');
   quizFloat.className = 'quiz-float';
@@ -129,7 +129,7 @@ function mountQuizFloat(){
   `;
   document.body.appendChild(quizFloat);
 }
-mountQuizFloat();
+mountQuizFloat();*/
 
 const musicBtn = document.getElementById('toggleMusic');
 const music = document.getElementById('bg-music');
